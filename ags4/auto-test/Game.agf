@@ -8485,6 +8485,16 @@
         <TypeID>4</TypeID>
         <VolumeReductionWhileSpeechPlaying>100</VolumeReductionWhileSpeechPlaying>
       </AudioClipType>
+      <AudioClipType>
+        <BackwardsCompatibilityType>False</BackwardsCompatibilityType>
+        <CrossfadeClips>FastFade</CrossfadeClips>
+        <MaxChannels>1</MaxChannels>
+        <Name>TypeCrossfade</Name>
+        <ReserveExclusiveChannels>False</ReserveExclusiveChannels>
+        <ReservedChannels>0</ReservedChannels>
+        <TypeID>5</TypeID>
+        <VolumeReductionWhileSpeechPlaying>0</VolumeReductionWhileSpeechPlaying>
+      </AudioClipType>
     </AudioClipTypes>
     <Translations />
   </Game>
