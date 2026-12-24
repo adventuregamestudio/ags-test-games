@@ -18,6 +18,9 @@ struct TestHelpers
   /// Locks mouse cursor at certain position.
   /// Necessary for the test which require cursor hovering certain elements
   import static void LockCursorAt(int x, int y);
+  /// Resets primary camera to 0,0 and room bg size, 
+  /// resets primary viewport to full screen.
+  import static void ResetCameraAndViewport();
 };
 
 import void LoseAllInventory(this Character*);
